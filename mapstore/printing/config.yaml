@@ -20,8 +20,6 @@ scales:
   - 100000
   - 200000
   - 500000
-  - 100000
-  - 500000
   - 1000000
   - 2000000
   - 4000000
@@ -30,6 +28,12 @@ scales:
 
 formats:
   - '*'
+
+#===========================================================================
+# browser headers sent by the print engine with the map requests.
+# Some tile servers (e.g. OpenStreetMap) refuse requests without them.
+#===========================================================================
+headers: ['Referer', 'User-Agent']
 
 #===========================================================================
 # the list of allowed hosts
@@ -1274,7 +1278,7 @@ layouts:
           items:
             - !image
               maxWidth: 1105
-              url: '/${configDir}/print_header.png'
+              url: 'file://${configDir}/print_header.png'
         - !map
           width: 837
           height: 1340
@@ -1309,13 +1313,13 @@ layouts:
               failOnBrokenUrl: false
         - !columns
           absoluteX: 834
-          absoluteY: 198
+          absoluteY: 140
           width: 40
           items:
             - !image
               maxWidth: 40
               maxHeight: 40
-              url: 'file:/${configDir}/Arrow_North_CFCF.svg'
+              url: 'file://${configDir}/Arrow_North_CFCF.svg'
               rotation: '${rotation}'
         - !columns
           absoluteX: 42
@@ -1392,7 +1396,7 @@ layouts:
           items:
             - !image
               maxWidth: 1563
-              url: '/${configDir}/print_header.png'
+              url: 'file://${configDir}/print_header.png'
         - !map
           width: 1184
           height: 840
@@ -1426,14 +1430,14 @@ layouts:
               backgroundColor: #ffffff
               failOnBrokenUrl: false
         - !columns
-          absoluteX: 834
-          absoluteY: 198
+          absoluteX: 1170
+          absoluteY: 220
           width: 40
           items:
             - !image
               maxWidth: 40
               maxHeight: 40
-              url: 'file:/${configDir}/Arrow_North_CFCF.svg'
+              url: 'file://${configDir}/Arrow_North_CFCF.svg'
               rotation: '${rotation}'
         - !columns
           absoluteX: 42
@@ -1492,21 +1496,21 @@ layouts:
           items:
             - !image
               maxWidth: 1105
-              url: '/${configDir}/print_header.png'
+              url: 'file://${configDir}/print_header.png'
         - !map
           width: 1111
           height: 1340
           absoluteX: 42
           absoluteY: 1400
         - !columns
-          absoluteX: 834
-          absoluteY: 198
+          absoluteX: 1100
+          absoluteY: 140
           width: 40
           items:
             - !image
               maxWidth: 40
               maxHeight: 40
-              url: 'file:/${configDir}/Arrow_North_CFCF.svg'
+              url: 'file://${configDir}/Arrow_North_CFCF.svg'
               rotation: '${rotation}'
         - !columns
           absoluteX: 42
@@ -1583,21 +1587,21 @@ layouts:
           items:
             - !image
               maxWidth: 1563
-              url: '/${configDir}/print_header.png'
+              url: 'file://${configDir}/print_header.png'
         - !map
           width: 1600
           height: 840
           absoluteX: 42
           absoluteY: 990
         - !columns
-          absoluteX: 834
-          absoluteY: 198
+          absoluteX: 1580
+          absoluteY: 230
           width: 40
           items:
             - !image
               maxWidth: 40
               maxHeight: 40
-              url: 'file:/${configDir}/Arrow_North_CFCF.svg'
+              url: 'file://${configDir}/Arrow_North_CFCF.svg'
               rotation: '${rotation}'
         - !columns
           absoluteX: 42
@@ -1656,21 +1660,21 @@ layouts:
           items:
             - !image
               maxWidth: 1105
-              url: '/${configDir}/print_header.png'
+              url: 'file://${configDir}/print_header.png'
         - !map
           width: 1111
           height: 1340
           absoluteX: 42
           absoluteY: 1400
         - !columns
-          absoluteX: 834
-          absoluteY: 198
+          absoluteX: 1100
+          absoluteY: 140
           width: 40
           items:
             - !image
               maxWidth: 40
               maxHeight: 40
-              url: 'file:/${configDir}/Arrow_North_CFCF.svg'
+              url: 'file://${configDir}/Arrow_North_CFCF.svg'
               rotation: '${rotation}'
         - !columns
           absoluteX: 42
@@ -1784,21 +1788,21 @@ layouts:
           items:
             - !image
               maxWidth: 1563
-              url: '/${configDir}/print_header.png'
+              url: 'file://${configDir}/print_header.png'
         - !map
           width: 1600
           height: 840
           absoluteX: 42
           absoluteY: 990
         - !columns
-          absoluteX: 834
-          absoluteY: 198
+          absoluteX: 1580
+          absoluteY: 220
           width: 40
           items:
             - !image
               maxWidth: 40
               maxHeight: 40
-              url: 'file:/${configDir}/Arrow_North_CFCF.svg'
+              url: 'file://${configDir}/Arrow_North_CFCF.svg'
               rotation: '${rotation}'
         - !columns
           absoluteX: 42

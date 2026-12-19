@@ -74,10 +74,6 @@ spring:
           filters:
           # https://github.com/spring-cloud/spring-cloud-gateway/issues/1748
           - RewritePath=/dataset,/dataset/
-        - id: airflow
-          uri: ${georchestra.gateway.services.airflow.target}
-          predicates:
-          - Path=/airflow/**
         - id: gaia
           uri: ${georchestra.gateway.services.gaia.target}
           predicates:
@@ -106,7 +102,6 @@ georchestra.gateway.services:
   ogc-api-records.target: http://${OGC_API_RECORDS_HOST:ogc-api-records}:8080/ogc-api-records/
   datafeeder-backend.target: http://${DATAFEEDER_BACKEND:datafeeder-backend}:8000/
   datafeeder-frontend.target: http://${DATAFEEDER_FRONTEND:datafeeder-frontend}:8080/
-  airflow.target: http://airflow-apiserver:8081/airflow
   gaia.target: http://${GAIA_BACK_HOST:gaia-back}:5002/gaia/
   maelstro-backend.target: http://${MAELSTRO_BACKEND_HOST:maelstro-back}:8000/
   maelstro.target: http://${MAELSTRO_FRONT_HOST:maelstro-front}:8080/maelstro/
